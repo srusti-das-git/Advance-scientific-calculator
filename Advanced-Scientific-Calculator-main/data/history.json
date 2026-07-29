@@ -1,0 +1,10 @@
+[
+    {
+        "expression": "9*9",
+        "result": "81"
+    },
+    {
+        "expression": "698**2",
+        "result": "487204"
+    }
+]
